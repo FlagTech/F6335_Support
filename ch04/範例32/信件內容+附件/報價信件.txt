@@ -1,0 +1,42 @@
+der:
+
+Total quantity across all quoted product models is greater than 120 units; and
+
+Product subtotal is greater than USD 3,500.
+
+Meeting only one condition does not qualify for free shipping. For calculation purposes, the practical minimums are 121 units and USD 3,500.01.
+
+Payment and exchange rate
+
+Payment is due in full on the order date.
+
+The quotation does not lock a TWD exchange rate.
+
+USD product charges and any payable USD freight will be converted to TWD using the spot USD/TWD exchange rate on the payment date.
+
+The final TWD purchasing cost may therefore change with the exchange rate.
+
+Standard shipment schedule
+
+For the demonstration order date of November 6, 2026, quantities within the standard availability shown in the attachment are estimated to:
+
+Ship on November 13, 2026; and
+
+Arrive on November 20, 2026.
+
+MA-01 availability and delayed quantity
+
+Only 4 units of MA-01 are available for the standard schedule.
+
+Any MA-01 quantity above 4 requires a 30-day restocking period.
+
+For an order placed on November 6, additional MA-01 units are estimated to ship on December 6, 2026 and arrive on December 13, 2026.
+
+The USD 85 freight rule is applied per purchase order. The delayed MA-01 portion does not create a second order charge by itself.
+
+Please use the model codes in the attachment as the product-matching keys when comparing this quotation with other suppliers.
+
+Best regards,
+
+Hao Chen
+BrightPro Trading Co.
